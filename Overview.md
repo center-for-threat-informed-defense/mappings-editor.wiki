@@ -2,13 +2,13 @@ The **Mappings Editor** is a web application designed to streamline the creation
 
 With the [**Mappings Explorer Toolchain**](https://github.com/center-for-threat-informed-defense/mappings-explorer), a saved Mapping File can be exported to a plain .CSV, .JSON, .YAML, or Microsoft Excel (.XLSX) File, an [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) Layer, or a [Structured Threat Information Expression (STIX™)](https://oasis-open.github.io/cti-documentation/) Bundle.
 
-<img width="1362" alt="01_editor_interface" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/5031939c-8a4c-4b9a-8fe7-217abf9bdeb9">
-
 # Getting Started
 
 To get started, simply open the Editor in your browser of choice — no installation required:
 
 [INSERT BUTTON HERE]
+
+<img width="1362" alt="01_editor_interface" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/5031939c-8a4c-4b9a-8fe7-217abf9bdeb9">
 
 From here, you can either choose to open one of our [example Mapping Files]() or [create your own]().
 
