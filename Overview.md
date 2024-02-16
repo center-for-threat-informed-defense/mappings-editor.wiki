@@ -12,7 +12,7 @@ To get started, simply open the Editor in your browser of choice — no installa
 
 From here, you can either choose to open one of our [example Mapping Files]() or [create your own]().
 
-## Example Mapping Projects
+## Example Mappings Projects
 
 Click one of the following links to open an example Mapping File from our corpus:
 
