@@ -1,4 +1,4 @@
-The **Mappings Editor** is a web application designed to streamline the creation of _Mapping Files_. These files consist of _Mappings_, each of which associate a security control, vulnerability, or capability to an adversary behavior catalogued by [MITRE ATT&CK®](https://attack.mitre.org/). The Editor makes it easy to quickly create, edit, and review Mappings and includes several features specially engineered to enhance the mapping process.
+The **Mappings Editor** is a web application designed to streamline the creation of _Mapping Files_. These files consist of _Mappings_, each of which associate a security control, vulnerability, or capability to an adversary behavior catalogued by [MITRE ATT&CK®](https://attack.mitre.org/). The Editor makes it quick and easy to create, edit, and review Mappings and includes several features specially engineered to enhance the mapping process.
 
 With the [**Mappings Explorer Toolchain**](https://github.com/center-for-threat-informed-defense/mappings-explorer), a saved Mapping File can be exported to a plain .CSV, .JSON, .YAML, or Microsoft Excel (.XLSX) File, an [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) Layer, or a [Structured Threat Information Expression (STIX™)](https://oasis-open.github.io/cti-documentation/) Bundle.
 
@@ -86,9 +86,9 @@ Supported Technology Domains and ATT&CK Versions include:
 
 | `technology_domain` | `attack_version`                                                                                                           |
 |---------------------|----------------------------------------------------------------------------------------------------------------------------|
-| `enterprise`        | `14.1`, `14.0`, `13.1`, `13.0`, `12.1`, `12.0`, `11.2`, `11.1`, `11.0`, `10.1`, `10.0`, `9.0`, `8.2`, `8.1`, `8.0`         |
-| `ics`               | `14.1`, `14.0`, `13.1`, `13.0`, `12.1`, `12.0`, `11.3`, `11.2`, `11.1`, `11.0`, `10.1`, `10.0`, `9.0`, `8.2`, `8.1`, `8.0` |
-| `mobile`            | `14.1`, `14.0`, `13.1`, `13.0`, `12.1`, `12.0`, `11.3`, `10.1`, `10.0`, `9.0`, `8.2`, `8.1`, `8.0`                         |
+| `enterprise`        | `14.1`, `14.0`, `13.1`, `13.0`, `12.1`, `12.0`, `11.2`, <br> `11.1`, `11.0`, `10.1`, `10.0`, `9.0`, `8.2`, `8.1`, `8.0`         |
+| `ics`               | `14.1`, `14.0`, `13.1`, `13.0`, `12.1`, `12.0`, `11.3`, <br> `11.2`, `11.1`, `11.0`, `10.1`, `10.0`, `9.0`, `8.2`, `8.1`, `8.0` |
+| `mobile`            | `14.1`, `14.0`, `13.1`, `13.0`, `12.1`, `12.0`, `11.3`, <br> `10.1`, `10.0`, `9.0`, `8.2`, `8.1`, `8.0`                         |
 </div>
 
 ### 4. Configure the File's Mapping Types
