@@ -35,7 +35,7 @@ Or, if you prefer, you can download one of the many Mapping Files available from
 
 Before work can begin in the Mappings Editor, a fresh Mapping File is needed. Currently, the best way to create one is by downloading a blank Mapping File and configuring it yourself. In the future, this process will be built directly into the Editor.
 
-### 1. Download new Mapping File
+### 1. Download a Blank Mapping File
 
 Download a blank [Mapping File]() and open it in your text editor of choice. If you're unsure, simply use _Notepad_ if on Windows, _TextEdit_ if on MacOS, or _gedit_ if on Linux. Once open, the text file should look something like this:
 
@@ -43,8 +43,8 @@ Download a blank [Mapping File]() and open it in your text editor of choice. If 
 {
   "metadata": {
     "mapping_version": "1.0.0",
-    "attack_version": "",
     "technology_domain": "",
+    "attack_version": "",
     "mapping_framework": "",
     "mapping_framework_version": "",
     "mapping_types": {
@@ -62,11 +62,33 @@ Download a blank [Mapping File]() and open it in your text editor of choice. If 
 
 ### 2. Configure the File's Mapping Framework
 
+To start, you'll need to select the capabilities being mapped to ATT&CK. For the purposes of this guide, we’ll use NIST 800-53.
 
+```json
+    "mapping_framework": "nist_800-53",
+    "mapping_framework_version": "rev5",
+```
+
+It’s important that we record the version of the Framework we’re mapping from and the version of ATT&CK we’re mapping to. Each version number allows us to understand the state each framework was in when the mapping took place.
 
 ### 3. Configure the File's ATT&CK Version
 
+Next, select and configure the Technology Domain and ATT&CK version being mapped to.
 
+```json
+    "technology_domain": "enterprise",
+    "attack_version": "14.1",
+```
+
+Supported Technology Domains and ATT&CK Versions include:
+
+<div align="center">
+
+| `technology_domain` | `attack_version`                                                                                                   |
+|---------------------|--------------------------------------------------------------------------------------------------------------------|
+| `enterprise`        | `14.1`, `14.0`, `13.1`, `13.0`, `12.1`, `12.0`, `11.2`, `11.1`, `11.0`, `10.1`, `10.0`, `9.0`, `8.2`, `8.1`, `8.0` |
+
+</div>
 
 ### 4. Configure the File's Mapping Types
 
