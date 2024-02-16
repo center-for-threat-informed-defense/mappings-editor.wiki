@@ -16,14 +16,14 @@ From here, you can either choose to open one of our [example Mapping Files]() or
 
 Click one of the following links to open an example Mapping File from our corpus:
 
-| Mapping Framework           | Framework Version | ATT&CK Technology Domain | ATT&CK Version | Link      |
-|-----------------------------|-------------------|--------------------------|----------------|-----------|
-| Amazon Web Services (AWS)   | 09/21/2021        | Enterprise               | v9.0           | [Open Editor ↗]() |
-| Microsoft Azure             | 06/29/2021        | Enterprise               | v8.2           | [Open Editor ↗]() |
-| CVE                         | 10/21/2021        | Enterprise               | v9.0           | [Open Editor ↗]() |
-| Google Cloud Platform (GCP) | 06/28/2022        | Enterprise               | v10.0          | [Open Editor ↗]() |
-| NIST 800-53                 | Revision 5        | Enterprise               | v14.1          | [Open Editor ↗]() |
-| VERIS                       | v1.3.7            | Enterprise               | v12.1          | [Open Editor ↗]() |
+| Mapping Framework           | Framework Version | Technology Domain | ATT&CK Version | Link      |
+|-----------------------------|-------------------|-------------------|----------------|-----------|
+| Amazon Web Services (AWS)   | 09/21/2021        | Enterprise        | v9.0           | [Open Editor ↗]() |
+| Microsoft Azure             | 06/29/2021        | Enterprise        | v8.2           | [Open Editor ↗]() |
+| CVE                         | 10/21/2021        | Enterprise        | v9.0           | [Open Editor ↗]() |
+| Google Cloud Platform (GCP) | 06/28/2022        | Enterprise        | v10.0          | [Open Editor ↗]() |
+| NIST 800-53                 | Revision 5        | Enterprise        | v14.1          | [Open Editor ↗]() |
+| VERIS                       | v1.3.7            | Enterprise        | v12.1          | [Open Editor ↗]() |
 
 Or, if you prefer, you can download one of the many Mapping Files available from [our corpus](https://github.com/center-for-threat-informed-defense/mappings-explorer/tree/main/mappings).
 
