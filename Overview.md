@@ -16,6 +16,8 @@ From here, you can either choose to open one of our [example Mapping Files]() or
 
 Click one of the following links to open an example Mapping File from our corpus:
 
+<div align="center">
+
 | Mapping Framework           | Framework Version | Technology Domain | ATT&CK Version | Link      |
 |-----------------------------|-------------------|-------------------|----------------|-----------|
 | Amazon Web Services (AWS)   | 09/21/2021        | Enterprise        | v9.0           | [Open Editor ↗]() |
@@ -25,15 +27,17 @@ Click one of the following links to open an example Mapping File from our corpus
 | NIST 800-53                 | Revision 5        | Enterprise        | v14.1          | [Open Editor ↗]() |
 | VERIS                       | v1.3.7            | Enterprise        | v12.1          | [Open Editor ↗]() |
 
+</div>
+
 Or, if you prefer, you can download one of the many Mapping Files available from [our corpus](https://github.com/center-for-threat-informed-defense/mappings-explorer/tree/main/mappings).
 
 ## Create a New Mappings Project
 
-Before we can work with the Mappings Editor, we need to create a fresh Mapping File. Currently, the best way to start is by downloading a blank Mapping File and configuring it yourself. 
+Before work can begin in the Mappings Editor, a fresh Mapping File is needed. Currently, the best way to create one is by downloading a blank Mapping File and configuring it yourself. In the future, this process will be built directly into the Editor.
 
 ### 1. Download new Mapping File
 
-Download a blank [Mapping File]() and open the text file in a text editor of your choosing.
+Download a blank [Mapping File]() and open it in your text editor of choice. If you're unsure, simply use _Notepad_ if on Windows, _TextEdit_ if on MacOS, or _gedit_ if on Linux. Once open, the text file should look something like this:
 
 ```json
 {
@@ -56,9 +60,18 @@ Download a blank [Mapping File]() and open the text file in a text editor of you
 }
 ```
 
-### 2. Configure the Project's Mapping Framework
+### 2. Configure the File's Mapping Framework
 
 
 
-### 3. Configure the Project's ATT&CK Version
+### 3. Configure the File's ATT&CK Version
 
+
+
+### 4. Configure the File's Mapping Types
+
+### 5. Configure the File's Capability Groups
+
+### 6. (Optional) Configure the File's Author
+
+### 7. Open the File
