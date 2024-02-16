@@ -33,7 +33,7 @@ Or, if you prefer, you can download one of the many Mapping Files available from
 
 ## Create a New Mappings Project
 
-Before work can begin in the Mappings Editor, a fresh Mapping File is needed. Currently, the best way to create one is by downloading a blank Mapping File and configuring it yourself. In the future, this process will be built directly into the Editor.
+Before work can start in the Mappings Editor, a fresh Mapping File is needed. Currently, the best way to create one is by downloading a blank Mapping File and configuring it yourself. In the future, this process will be built directly into the Editor.
 
 ### 1. Download a Blank Mapping File
 
