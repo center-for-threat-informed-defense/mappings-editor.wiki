@@ -93,6 +93,57 @@ Supported Technology Domains and ATT&CK Versions include:
 
 ### 4. Configure the File's Mapping Types
 
+Next, decide the semantics of each valid _Mapping Type_. In this example, NIST 800-53 Controls are being mapped to ATT&CK (Enterprise) Techniques and each link (connecting a Control to a Technique) represents an ability an adversary **loses** when an organization employs the associated control. In this example, there's only one Mapping Type (`"protects"`) which indicates that a control "protects" against a technique.
+
+```json
+    "mapping_types": {
+      "protects": {
+        "name": "Protects",
+        "description": "The benefit an adversary loses when the control is employed."
+      }
+    },
+```
+
+Notice, there are **three** pieces of information needed to properly define a Mapping Type:
+
+```json
+    "mapping_types": {
+      "[MAPPING TYPE ID]": {
+        "name": "[MAPPING TYPE NAME]",
+        "description": "[MAPPING TYPE DESCRIPTION]"
+      }
+    },
+```
+
+- **`[MAPPING TYPE ID]`**: The Mapping Type's machine-readable identifier. This ID should **ONLY** contain lowercase alphanumerics where all spaces are replaced with underscores (`_`).
+- **`[MAPPING TYPE NAME]`**: The Mapping Type's human-readable name.
+- **`[MAPPING TYPE DESCRIPTION]`**: A description of the Mapping Type's semantics. 
+
+Keep in mind, you can define multiple link types (each with their own semantics) in a single Mapping File. For instance, CVE Mappings define three distinct link types.
+
+```json
+    "mapping_types": {
+      "primary_impact": {
+        "name": "Primary Impact",
+        "description": "The initial benefit gained through exploitation of a vulnerability."
+      },
+      "secondary_impact": {
+        "name": "Secondary Impact",
+        "description": "What the adversary can do by gaining the benefit of the primary impact."
+      },
+      "exploitation_technique": {
+        "name": "Exploitation Technique",
+        "description": "The method used to exploit the vulnerability."
+      }
+    },
+```
+
+Once defined, your list of valid Mapping Types will appear between every Mapping:
+
+<div align="center">
+<img width="592" alt="02_mapping_types_interface" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/0dcef912-4243-4bce-b775-8ac0e6b68768">
+</div>
+
 ### 5. Configure the File's Capability Groups
 
 ### 6. (Optional) Configure the File's Author
