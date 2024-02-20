@@ -141,7 +141,7 @@ Keep in mind, you can define multiple link types (each with their own semantics)
 Once defined, your list of valid Mapping Types will appear between every Mapping:
 
 <div align="center">
-<img width="592" alt="02_mapping_types_interface" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/0dcef912-4243-4bce-b775-8ac0e6b68768">
+<img width="592" alt="02_mapping_types_interface" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/dba55bc3-0903-4c24-871a-12328dc745f5">
 </div>
 
 ### 5. Configure the File's Capability Groups
