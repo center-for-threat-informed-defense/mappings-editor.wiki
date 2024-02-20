@@ -62,14 +62,16 @@ Download a blank [Mapping File]() and open it in your text editor of choice. If 
 
 ### 2. Configure the File's Mapping Framework
 
-To start, you'll need to select the capabilities being mapped to ATT&CK. For the purposes of this guide, we’ll use NIST 800-53.
+To start, configure the Mapping Framework's identifier and version. The Mapping Framework is the name of the set of controls, vulnerabilities, or capabilities being mapped. For the purposes of this guide, we'll use NIST 800-53 (Revision 5).
 
 ```json
     "mapping_framework": "nist_800-53",
     "mapping_framework_version": "rev5",
 ```
 
-It’s important that we record the version of the Framework we’re mapping from and the version of ATT&CK we’re mapping to. Each version number allows us to understand the state each framework was in when the mapping took place.
+The Mapping Framework's identifier (`mapping_framework`) should **ONLY** contain lowercase letters, numbers, or special characters and all spaces should be replaced with underscores (`_`).
+
+The Mapping Framework's version (`mapping_framework_version`) should _uniquely_ identify the specific set of capabilities being mapped. When sourcing the Mapping Framework data, attempt to identify the framework's version number, document revision number, date of publication, or anything that can be used to uniquely identify the data being used. **If the Mapping Framework is not versioned by the publisher, use the the most recent date you accessed the data as the version number. (e.g. `2/20/24`)**
 
 ### 3. Configure the File's ATT&CK Version
 
@@ -115,7 +117,7 @@ Notice, there are **three** pieces of information needed to properly define a Ma
     },
 ```
 
-- **`[MAPPING TYPE ID]`**: The Mapping Type's machine-readable identifier. This ID should **ONLY** contain lowercase alphanumerics where all spaces are replaced with underscores (`_`).
+- **`[MAPPING TYPE ID]`**: The Mapping Type's machine-readable identifier. This ID should **ONLY** contain lowercase alphanumerics and all spaces should be replaced with underscores (`_`).
 - **`[MAPPING TYPE NAME]`**: The Mapping Type's human-readable name.
 - **`[MAPPING TYPE DESCRIPTION]`**: A description of the Mapping Type's semantics. 
 
