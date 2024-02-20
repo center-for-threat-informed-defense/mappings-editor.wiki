@@ -62,7 +62,7 @@ Download a blank [Mapping File]() and open it in your text editor of choice. If 
 
 ### 2. Configure the File's Mapping Framework
 
-To start, configure the Mapping Framework's identifier and version. The Mapping Framework is the name of the set of controls, vulnerabilities, or capabilities being mapped. For the purposes of this guide, we'll use NIST 800-53 (Revision 5).
+To start, configure the Mapping Framework's identifier and version. The Mapping Framework is the set of controls, vulnerabilities, or capabilities being mapped. For the purposes of this guide, we'll use NIST 800-53 (Revision 5).
 
 ```json
     "mapping_framework": "nist_800-53",
