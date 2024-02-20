@@ -93,7 +93,7 @@ Supported Technology Domains and ATT&CK Versions include:
 
 ### 4. Configure the File's Mapping Types
 
-Next, decide the semantics of each valid _Mapping Type_. In this example, NIST 800-53 Controls are being mapped to ATT&CK (Enterprise) Techniques and each link (connecting a Control to a Technique) represents an ability an adversary **loses** when the associated control is employed. In this example, there's only one Mapping Type (`"protects"`) which indicates that a control "protects" against a technique.
+Next, decide the semantics of each valid _Mapping Type_. In this example, NIST 800-53 Controls are being mapped to ATT&CK (Enterprise) Techniques and each link (connecting a Control to a Technique) represents an ability an adversary **loses** when the associated control is employed. In this case, there's only one Mapping Type (`"protects"`) which indicates that a control "protects" against a technique.
 
 ```json
     "mapping_types": {
@@ -145,6 +145,26 @@ Once defined, your list of valid Mapping Types will appear between every Mapping
 </div>
 
 ### 5. Configure the File's Capability Groups
+
+Finally, decide how you plan to organize your Mappings. Mapping Files can contain thousands of Mappings. Capability Groups allow you to organize your Mappings into "folders". NIST 800-53 already organizes its Controls into "Control Families":
+
+```json
+  "capability_groups": {
+    "AC": "Access Control",
+    "CA": "Security Assessment and Authorization",
+    "CM": "Configuration Management",
+    "SC": "System and Communications Protection",
+    "SI": "System and Information Integrity",
+    "CP": "Contingency Planning",
+    "IA": "Identification and Authentication",
+    "SA": "System and Services Acquisition",
+    "RA": "Risk Assessment",
+    "MP": "Media Protection",
+    "SR": "Supply Chain Risk Management",
+    "AU": "Audit and Accountability",
+    "IR": "Incident Response"
+  }
+``` 
 
 ### 6. (Optional) Configure the File's Author
 
