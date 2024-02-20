@@ -75,7 +75,7 @@ The Mapping Framework's version (`mapping_framework_version`) should _uniquely_ 
 
 ### 3. Configure the File's ATT&CK Version
 
-Next, select and configure the Technology Domain and ATT&CK version being mapped to.
+Next, configure the Technology Domain and ATT&CK version being mapped to.
 
 ```json
     "technology_domain": "enterprise",
