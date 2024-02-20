@@ -71,7 +71,7 @@ To start, configure the Mapping Framework's identifier and version. The Mapping 
 
 The Mapping Framework's identifier (`mapping_framework`) should **ONLY** contain lowercase letters, numbers, or special characters and all spaces should be replaced with underscores (`_`).
 
-The Mapping Framework's version (`mapping_framework_version`) should _uniquely_ identify the specific set of capabilities being mapped. When sourcing the Mapping Framework data, attempt to identify the framework's version number, document revision number, date of publication, or anything that can uniquely identify the _exact_ data being used. **If the Mapping Framework is not versioned by the publisher, use the the most recent date you accessed the data as the version number. (e.g. `2/20/24`)**
+The Mapping Framework's version (`mapping_framework_version`) should _uniquely_ identify the specific set of capabilities being mapped. When sourcing the Mapping Framework data, attempt to identify the framework's version number, document revision number, date of publication, or anything that can uniquely identify the _exact_ data being used. **If the Mapping Framework is not versioned by the publisher, use the the most recent date you accessed the data as the version number. (e.g. `"2/20/24"`)**
 
 ### 3. Configure the File's ATT&CK Version
 
@@ -95,7 +95,7 @@ Supported Technology Domains and ATT&CK Versions include:
 
 ### 4. Configure the File's Mapping Types
 
-Next, decide the semantics of each valid _Mapping Type_. In this example, NIST 800-53 Controls are being mapped to ATT&CK (Enterprise) Techniques and each link (connecting a Control to a Technique) represents an ability an adversary **loses** when the associated control is employed. In this case, there's only one Mapping Type (`"protects"`) which indicates that a control "protects" against a technique.
+Next, decide the semantics of each valid _Mapping Type_. In this example, NIST 800-53 Controls are being mapped to ATT&CK (Enterprise) Techniques and each link (connecting a Control to a Technique) represents an ability an adversary **loses** when the associated control is employed. So, in this example, there's only one Mapping Type (`"protects"`) which indicates that a control "protects" against a technique.
 
 ```json
     "mapping_types": {
@@ -148,7 +148,7 @@ Once defined, your list of valid Mapping Types will appear between every Mapping
 
 ### 5. Configure the File's Capability Groups
 
-Finally, decide how you plan to organize your Mappings. Mapping Files can contain thousands of Mappings. Capability Groups allow you to organize your Mappings into "folders". NIST 800-53 already organizes its Controls into "Control Families":
+Finally, decide how you'll organize your Mappings. Mapping Files can contain thousands of Mappings. Capability Groups allow you to organize your Mappings into "folders". NIST 800-53 already organizes its Controls into "Control Families":
 
 ```json
   "capability_groups": {
