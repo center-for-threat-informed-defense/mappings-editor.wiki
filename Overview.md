@@ -97,13 +97,13 @@ Supported Technology Domains and ATT&CK Versions include:
 
 ### 4. Configure the File's Mapping Types
 
-Next, decide the semantics of each valid _Mapping Type_. In this example, NIST 800-53 Controls are being mapped to ATT&CK (Enterprise) Techniques and each link (connecting a Control to a Technique) indicates that a control "protects" against a technique.
+Next, decide the semantics of each valid _Mapping Type_. In this example, NIST 800-53 Controls are being mapped to ATT&CK (Enterprise) Techniques and each link (from a Control to a Technique) represents protection offered by a Control against a Technique.
 
 ```json
     "mapping_types": {
       "protects": {
         "name": "Protects",
-        "description": "The ability (technique) an adversary loses when the control is employed."
+        "description": "The benefit an adversary loses when the control is employed."
       }
     },
 ```
