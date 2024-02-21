@@ -193,7 +193,7 @@ The list of Capability Groups will appear in the body of the Editor:
 
 You can optionally configure the file's authorship by specifying one or more of the following properties:
 
-```
+```json
     "author": "Jane Doe"
     "contact": "ctid@mitre-engenuity.org",
     "organization": "Center for Threat Informed Defense",
