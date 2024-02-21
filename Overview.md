@@ -1,3 +1,5 @@
+<img height="80" alt="mapex_editor_logo" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/c41bac1a-2eec-457a-a717-2b5fb3dc1b37">
+
 The **Mappings Editor** is a web application designed to streamline the creation of _Mapping Files_. These files consist of _Mappings_, each of which associate a security control, vulnerability, or capability to an adversary behavior catalogued by [MITRE ATT&CK®](https://attack.mitre.org/). The Editor makes it quick and easy to create, edit, and review Mappings and includes several features specially engineered to enhance the mapping process.
 
 With the [**Mappings Explorer Toolchain**](https://github.com/center-for-threat-informed-defense/mappings-explorer), a saved Mapping File can be exported to a plain .CSV, .JSON, .YAML, or Microsoft Excel (.XLSX) File, an [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) Layer, or a [Structured Threat Information Expression (STIX™)](https://oasis-open.github.io/cti-documentation/) Bundle.
