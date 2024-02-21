@@ -95,13 +95,13 @@ Supported Technology Domains and ATT&CK Versions include:
 
 ### 4. Configure the File's Mapping Types
 
-Next, decide the semantics of each valid _Mapping Type_. In this example, NIST 800-53 Controls are being mapped to ATT&CK (Enterprise) Techniques and each link (connecting a Control to a Technique) represents an ability an adversary **loses** when the associated control is employed. So, in this example, there's only one Mapping Type (`"protects"`) which indicates that a control "protects" against a technique.
+Next, decide the semantics of each valid _Mapping Type_. In this example, NIST 800-53 Controls are being mapped to ATT&CK (Enterprise) Techniques and each link (connecting a Control to a Technique) indicates that a control "protects" against a technique.
 
 ```json
     "mapping_types": {
       "protects": {
         "name": "Protects",
-        "description": "The benefit an adversary loses when the control is employed."
+        "description": "The ability (technique) an adversary loses when the control is employed."
       }
     },
 ```
@@ -140,7 +140,7 @@ Keep in mind, you can define multiple link types (each with their own semantics)
     },
 ```
 
-Once defined, your list of valid Mapping Types will appear between every Mapping:
+The list of valid Mapping Types will appear between every Mapping:
 
 <div align="center">
 <img width="592" alt="02_mapping_types_interface" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/dba55bc3-0903-4c24-871a-12328dc745f5">
@@ -148,7 +148,9 @@ Once defined, your list of valid Mapping Types will appear between every Mapping
 
 ### 5. Configure the File's Capability Groups
 
-Finally, decide how you'll organize your Mappings. Mapping Files can contain thousands of Mappings. Capability Groups allow you to organize your Mappings into "folders". NIST 800-53 already organizes its Controls into "Control Families":
+Finally, decide how to organize your Mappings. Mapping Files can contain thousands of individual Mappings. For this reason, the Mappings Editor allows you to collect Mappings into _Capability Groups_ which act like folders. A Mapping can be placed into a single Capability Group and a Capability Group can contain zero or more Mappings. It's up to _you_ to decide the best way to separate your Mappings and it will largely depend on the specifics of your Mappings Project.
+
+NIST 800-53 already organizes its Controls by _Control Families_, so it makes sense to organize the Mappings by those same families:
 
 ```json
   "capability_groups": {
@@ -167,6 +169,23 @@ Finally, decide how you'll organize your Mappings. Mapping Files can contain tho
     "IR": "Incident Response"
   }
 ``` 
+
+Notice, there are **two** pieces of information needed to properly define a Capability Group:
+
+```json
+  "capability_groups": {
+    "[GROUP ID]": "[GROUP NAME]"
+  }
+```
+
+- **`[GROUP ID]`**: The Capability Group's machine-readable identifier. This ID should **ONLY** contain alphanumerics and all spaces should be replaced with underscores (`_`).
+- **`[GROUP NAME]`**: The Capability Group's human-readable name.
+
+The list of Capability Groups will appear in the body of the Editor:
+
+<div align="center">
+<img width="911" alt="03_capability_groups" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/d19a9d42-b030-40d6-9892-e5c02c38f4da">
+</div>
 
 ### 6. (Optional) Configure the File's Author
 
