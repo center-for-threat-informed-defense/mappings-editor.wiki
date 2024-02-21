@@ -1,4 +1,4 @@
-<img height="80" alt="mapex_editor_logo" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/c41bac1a-2eec-457a-a717-2b5fb3dc1b37">
+<img height="62" alt="mapex_editor_logo" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/c29b60bc-d787-4fee-b1d4-b3ea01a1afbc">
 
 The **Mappings Editor** is a web application designed to streamline the creation of _Mapping Files_. These files consist of _Mappings_, each of which associate a security control, vulnerability, or capability to an adversary behavior catalogued by [MITRE ATT&CK®](https://attack.mitre.org/). The Editor makes it quick and easy to create, edit, and review Mappings and includes several features specially engineered to enhance the mapping process.
 
