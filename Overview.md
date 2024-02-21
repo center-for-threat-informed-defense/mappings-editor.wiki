@@ -184,7 +184,7 @@ Notice, there are **two** pieces of information needed to properly define a Capa
 The list of Capability Groups will appear in the body of the Editor:
 
 <div align="center">
-<img width="911" alt="03_capability_groups" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/d19a9d42-b030-40d6-9892-e5c02c38f4da">
+<img width="833" alt="03_capability_groups" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/6fb866ff-1dfc-4003-844e-44e160208982">
 </div>
 
 ### 6. (Optional) Configure the File's Author
