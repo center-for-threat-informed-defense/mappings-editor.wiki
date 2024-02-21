@@ -237,4 +237,4 @@ Save the configured Mapping File. In this example, it would look something like:
 }
 ```
 
-Open the Mappings Editor, navigate to `File > Open Mapping File...`, select the Mapping File, and start mapping!
+Open the Mappings Editor, navigate to `File > Open Mapping File...`, select the saved Mapping File, and start mapping!
