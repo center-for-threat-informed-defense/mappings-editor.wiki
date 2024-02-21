@@ -71,7 +71,7 @@ To start, configure the Mapping Framework's identifier and version. The Mapping 
 
 The Mapping Framework's identifier (`mapping_framework`) should **ONLY** contain lowercase letters, numbers, or special characters and all spaces should be replaced with underscores (`_`).
 
-The Mapping Framework's version (`mapping_framework_version`) should _uniquely_ identify the specific set of capabilities being mapped. When sourcing the Mapping Framework data, attempt to identify the framework's version number, document revision number, date of publication, or anything that can uniquely identify the _exact_ data being used. **If the Mapping Framework is not versioned by the publisher, use the date you accessed the data as the version number. (e.g. `"2/20/24"`)**
+The Mapping Framework's version (`mapping_framework_version`) should _uniquely_ identify the specific set of capabilities being mapped. When sourcing the Mapping Framework data, attempt to identify the framework's version number, document revision number, date of publication, or anything that can uniquely identify the _exact_ data being used. **If the Mapping Framework is not versioned by the publisher, use the date you accessed the data. (e.g. `"2/20/24"`)**
 
 ### 3. Configure the File's ATT&CK Version
 
