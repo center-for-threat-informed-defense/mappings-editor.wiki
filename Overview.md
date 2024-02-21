@@ -148,34 +148,34 @@ The list of valid Mapping Types will appear between every Mapping:
 
 ### 5. Configure the File's Capability Groups
 
-Finally, decide how to organize your Mappings. Mapping Files can contain thousands of individual Mappings. For this reason, the Mappings Editor allows you to collect Mappings into _Capability Groups_ which act like folders. A Mapping can be placed into a single Capability Group and a Capability Group can contain zero or more Mappings. It's up to _you_ to decide the best way to separate your Mappings and it will largely depend on the specifics of your Mappings Project.
+Finally, decide how to organize your Mappings. Mapping Files can contain thousands of individual Mappings. For this reason, the Mappings Editor allows you to collect Mappings into _Capability Groups_ (which act like folders). A Mapping can be placed into a single Capability Group and a Capability Group can contain any number of Mappings. It's up to _you_ to decide the best way to separate your Mappings and it will largely depend on the specifics of your Mappings Project.
 
-NIST 800-53 already organizes its Controls by _Control Families_, so it makes sense to organize the Mappings by those same families:
+NIST 800-53 already organizes its Controls into _Control Families_ so, for our example, it makes sense to organize the Mappings by those same families as well:
 
 ```json
-  "capability_groups": {
-    "AC": "Access Control",
-    "CA": "Security Assessment and Authorization",
-    "CM": "Configuration Management",
-    "SC": "System and Communications Protection",
-    "SI": "System and Information Integrity",
-    "CP": "Contingency Planning",
-    "IA": "Identification and Authentication",
-    "SA": "System and Services Acquisition",
-    "RA": "Risk Assessment",
-    "MP": "Media Protection",
-    "SR": "Supply Chain Risk Management",
-    "AU": "Audit and Accountability",
-    "IR": "Incident Response"
-  }
+    "capability_groups": {
+      "AC": "Access Control",
+      "CA": "Security Assessment and Authorization",
+      "CM": "Configuration Management",
+      "SC": "System and Communications Protection",
+      "SI": "System and Information Integrity",
+      "CP": "Contingency Planning",
+      "IA": "Identification and Authentication",
+      "SA": "System and Services Acquisition",
+      "RA": "Risk Assessment",
+      "MP": "Media Protection",
+      "SR": "Supply Chain Risk Management",
+      "AU": "Audit and Accountability",
+      "IR": "Incident Response"
+    }
 ``` 
 
 Notice, there are **two** pieces of information needed to properly define a Capability Group:
 
 ```json
-  "capability_groups": {
-    "[GROUP ID]": "[GROUP NAME]"
-  }
+    "capability_groups": {
+      "[GROUP ID]": "[GROUP NAME]"
+    }
 ```
 
 - **`[GROUP ID]`**: The Capability Group's machine-readable identifier. This ID should **ONLY** contain alphanumerics and all spaces should be replaced with underscores (`_`).
@@ -189,4 +189,54 @@ The list of Capability Groups will appear in the body of the Editor:
 
 ### 6. (Optional) Configure the File's Author
 
-### 7. Open the File
+You can optionally configure the file's authorship by specifying one or more of the following properties:
+
+```
+    "author": "Jane Doe"
+    "contact": "ctid@mitre-engenuity.org",
+    "organization": "Center for Threat Informed Defense",
+```
+
+### 7. Save the File
+
+Save the configured Mapping File. In this example, it would look something like: 
+
+```json
+{
+  "metadata": {
+    "mapping_version": "1.0.0",
+    "author": "Jane Doe"
+    "contact": "ctid@mitre-engenuity.org",
+    "organization": "Center for Threat Informed Defense",
+    "technology_domain": "enterprise",
+    "attack_version": "14.1",
+    "mapping_framework": "nist_800-53",
+    "mapping_framework_version": "rev5",
+    "mapping_types": {
+      "protects": {
+        "name": "Protects",
+        "description": "The ability (technique) an adversary loses when the control is employed."
+      }
+    },
+    "capability_groups": {
+      "AC": "Access Control",
+      "CA": "Security Assessment and Authorization",
+      "CM": "Configuration Management",
+      "SC": "System and Communications Protection",
+      "SI": "System and Information Integrity",
+      "CP": "Contingency Planning",
+      "IA": "Identification and Authentication",
+      "SA": "System and Services Acquisition",
+      "RA": "Risk Assessment",
+      "MP": "Media Protection",
+      "SR": "Supply Chain Risk Management",
+      "AU": "Audit and Accountability",
+      "IR": "Incident Response"
+    }
+  }
+}
+```
+
+With the new Mapping File configured, work can now begin!
+
+Open the Mappings Editor, navigate to `File > Open Mapping File...`, select the Mapping File, and start mapping!
