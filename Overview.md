@@ -217,7 +217,7 @@ Save the configured Mapping File. In this example, it would look something like:
     "mapping_types": {
       "protects": {
         "name": "Protects",
-        "description": "The ability (technique) an adversary loses when the control is employed."
+        "description": "The benefit an adversary loses when the control is employed."
       }
     },
     "capability_groups": {
