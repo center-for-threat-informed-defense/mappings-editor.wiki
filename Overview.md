@@ -110,16 +110,16 @@ Notice, there are **three** pieces of information needed to properly define a Ma
 
 ```json
     "mapping_types": {
-      "[MAPPING TYPE ID]": {
-        "name": "[MAPPING TYPE NAME]",
-        "description": "[MAPPING TYPE DESCRIPTION]"
+      "[TYPE ID]": {
+        "name": "[TYPE NAME]",
+        "description": "[TYPE DESCRIPTION]"
       }
     },
 ```
 
-- **`[MAPPING TYPE ID]`**: The Mapping Type's machine-readable identifier. This ID should **ONLY** contain lowercase alphanumerics and all spaces should be replaced with underscores (`_`).
-- **`[MAPPING TYPE NAME]`**: The Mapping Type's human-readable name.
-- **`[MAPPING TYPE DESCRIPTION]`**: A description of the Mapping Type's semantics. 
+- **`[TYPE ID]`**: The Mapping Type's machine-readable identifier. This ID should **ONLY** contain lowercase alphanumerics and all spaces should be replaced with underscores (`_`).
+- **`[TYPE NAME]`**: The Mapping Type's human-readable name.
+- **`[TYPE DESCRIPTION]`**: A description of the Mapping Type's semantics. 
 
 Keep in mind, you can define multiple link types (each with their own semantics) in a single Mapping File. For instance, CVE Mappings define three distinct link types.
 
