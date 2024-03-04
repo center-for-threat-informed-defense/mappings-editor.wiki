@@ -12,7 +12,7 @@ To get started, simply open the Editor in your browser of choice — no installa
 
 <img width="1362" alt="01_editor_interface" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/5031939c-8a4c-4b9a-8fe7-217abf9bdeb9">
 
-From here, you can either choose to open one of our [example Mapping Files]() or [create your own]().
+From here, you can either choose to open one of our [example Mapping Files](https://github.com/center-for-threat-informed-defense/mappings-editor/wiki/Overview#example-mappings-projects) or [create your own](https://github.com/center-for-threat-informed-defense/mappings-editor/wiki/Overview#create-a-new-mappings-project).
 
 ## Example Mappings Projects
 
@@ -39,7 +39,7 @@ Before work can start in the Mappings Editor, a fresh Mapping File is needed. Cu
 
 ### 1. Download a Blank Mapping File
 
-Download a blank [Mapping File]() and open it in your text editor of choice. If you're unsure, simply use _Notepad_ if on Windows, _TextEdit_ if on MacOS, or _gedit_ if on Linux. Once open, the text file should look something like this:
+Download a blank [Mapping File](https://raw.githubusercontent.com/center-for-threat-informed-defense/mappings-editor/main/docs/blank_mappings_file.json) and open it in your text editor of choice. If you're unsure, simply use _Notepad_ if on Windows, _TextEdit_ if on MacOS, or _gedit_ if on Linux. Once open, the text file should look something like this:
 
 ```json
 {
