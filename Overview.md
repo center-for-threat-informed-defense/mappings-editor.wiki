@@ -22,12 +22,12 @@ Click one of the following links to open an example Mapping File from our corpus
 
 | Mapping Framework           | Framework Version | Technology Domain | ATT&CK Version | Link      |
 |-----------------------------|-------------------|-------------------|----------------|-----------|
-| Amazon Web Services (AWS)   | 09/21/2021        | Enterprise        | v9.0           | [Open Editor ↗]() |
-| Microsoft Azure             | 06/29/2021        | Enterprise        | v8.2           | [Open Editor ↗]() |
-| CVE                         | 10/21/2021        | Enterprise        | v9.0           | [Open Editor ↗]() |
-| Google Cloud Platform (GCP) | 06/28/2022        | Enterprise        | v10.0          | [Open Editor ↗]() |
-| NIST 800-53                 | Revision 5        | Enterprise        | v14.1          | [Open Editor ↗]() |
-| VERIS                       | v1.3.7            | Enterprise        | v12.1          | [Open Editor ↗]() |
+| Amazon Web Services (AWS)   | 09/21/2021        | Enterprise        | v9.0           | [Open Editor ↗](https://center-for-threat-informed-defense.github.io/mappings-editor?src=https://raw.githubusercontent.com/center-for-threat-informed-defense/mappings-explorer/main/mappings/aws/attack-9.0/aws-09.21.2021/enterprise/aws-09.21.2021_attack-9.0-enterprise.json) |
+| Microsoft Azure             | 06/29/2021        | Enterprise        | v8.2           | [Open Editor ↗](https://center-for-threat-informed-defense.github.io/mappings-editor?src=https://raw.githubusercontent.com/center-for-threat-informed-defense/mappings-explorer/main/mappings/azure/attack-8.2/azure-06.29.2021/enterprise/azure-06.29.2021_attack-8.2-enterprise.json) |
+| CVE                         | 10/21/2021        | Enterprise        | v9.0           | [Open Editor ↗](https://center-for-threat-informed-defense.github.io/mappings-editor?src=https://raw.githubusercontent.com/center-for-threat-informed-defense/mappings-explorer/main/mappings/cve/attack-9.0/cve-10.21.2021/enterprise/cve-10.21.2021_attack-9.0-enterprise.json) |
+| Google Cloud Platform (GCP) | 06/28/2022        | Enterprise        | v10.0          | [Open Editor ↗](https://center-for-threat-informed-defense.github.io/mappings-editor?src=https://raw.githubusercontent.com/center-for-threat-informed-defense/mappings-explorer/main/mappings/gcp/attack-10.0/gcp-06.28.2022/enterprise/gcp-06.28.2022_attack-10.0-enterprise.json) |
+| NIST 800-53                 | Revision 5        | Enterprise        | v14.1          | [Open Editor ↗](https://center-for-threat-informed-defense.github.io/mappings-editor?src=https://raw.githubusercontent.com/center-for-threat-informed-defense/mappings-explorer/main/mappings/nist_800_53/attack-14.1/nist_800_53-rev5/enterprise/nist_800_53-rev5_attack-14.1-enterprise.json) |
+| VERIS                       | v1.3.7            | Enterprise        | v12.1          | [Open Editor ↗](https://center-for-threat-informed-defense.github.io/mappings-editor?src=https://raw.githubusercontent.com/center-for-threat-informed-defense/mappings-explorer/main/mappings/veris/attack-12.1/veris-1.3.7/enterprise/veris-1.3.7_attack-12.1-enterprise.json) |
 
 </div>
 
