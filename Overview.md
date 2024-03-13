@@ -10,7 +10,7 @@ To get started, simply open the Editor in your browser of choice — no installa
 
 [INSERT BUTTON HERE]
 
-<img width="1362" alt="01_editor_interface" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/5031939c-8a4c-4b9a-8fe7-217abf9bdeb9">
+<img width="1372" alt="01_editor_interface" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/b6223575-c81d-400a-a8f4-e13415f027aa">
 
 From here, you can either choose to open one of our [example Mapping Files](https://github.com/center-for-threat-informed-defense/mappings-editor/wiki/Overview#example-mappings-projects) or [create your own](https://github.com/center-for-threat-informed-defense/mappings-editor/wiki/Overview#create-a-new-mappings-project).
 
