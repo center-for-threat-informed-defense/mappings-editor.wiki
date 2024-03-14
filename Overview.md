@@ -8,7 +8,7 @@ Using the Mappings Editor, Mapping Files can even be exported as [ATT&CK Navigat
 
 To get started, simply open the Editor in your browser of choice — no installation required:
 
-[INSERT BUTTON HERE]
+[![button](https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/7775aca7-f851-4d39-968e-74e02b632142)](https://center-for-threat-informed-defense.github.io/mappings-editor/)
 
 <img width="1372" alt="01_editor_interface" src="https://github.com/center-for-threat-informed-defense/mappings-editor/assets/79934822/b6223575-c81d-400a-a8f4-e13415f027aa">
 
