@@ -20,7 +20,8 @@ All mappings that have changes associated with the new version of ATT&CK have th
 ## 4. Verify Each Mapping
 Go one by one through the mappings with changes and view the changes associated with each mapping. To view changes, select a mapping and open the Problem Pane. The Problem Pane will display differences in Technique Name, Technique Description, and Added/Removed Mitigations. If you are updating to a version lower than 18.0, the Editor will also display Added/Removed Detections. Because of the complete overhaul of Detections in ATT&CK v18, changes in detections are not visible in the Editor for ATT&CK Versions greater than 17. [ATT&CK Sync](https://center-for-threat-informed-defense.github.io/attack-sync/) will show a more detailed changelog and the [ATT&CK Website](https://attack.mitre.org/) will display detailed detection information for a Technique.
 
-<img width="1917" height="937" alt="Screenshot 2025-11-03 at 4 46 10 PM" src="https://github.com/user-attachments/assets/b6662b17-65f2-4263-b202-1b518f5d03e2" />
+<img width="536" height="728" alt="Screenshot 2025-11-03 at 5 04 28 PM" src="https://github.com/user-attachments/assets/87b76eb5-52dc-4071-9fc6-b2e27fc04bcf" />
+
 
 Update the mapping as needed to make sure the mapping is still valid for the updated technique.
 
