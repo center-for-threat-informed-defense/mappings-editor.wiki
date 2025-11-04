@@ -12,8 +12,10 @@ Navigate to `File > Upgrade ATT&CK Version`. You'll see that the current ATT&CK 
 
 Once the new version has been selected, it might not look like much has changed on first glance. The bottom bar of the editor will display your new ATT&CK Version and the file menu will show a checkmark next to your new version. In order to finish updating though, you'll need to look through the mappings one by one.
 
+If new ATT&CK Techniques have been added since the previous ATT&CK version, you'll want to create new mappings for those techniques. The Mappings Editor will only show changes to existing mappings. 
+
 ## 3. View the Mappings with Changes
-All mappings that have changes associated with the new version of ATT&CK have their status automatically changed to "Version Change Detected" and have a triangle icon next to them alerting you to this. In order to view all the mappings with changes, you can either filter the mappings statuses to only show Version Change Detected or filter by validity to only display Invalid mappings. 
+All mappings that have changes associated with the new version of ATT&CK have their status automatically changed to "Version Change Detected" and have a triangle icon next to them alerting you to this. Once you click on the new ATT&CK version, the editor will automatically update the Status filter to show you the mappings affected by the version update. If you need to get back to this view at any time, you can either filter the mappings statuses to only show Version Change Detected or filter by validity to only display Invalid mappings. 
 
 <img width="257" height="435" alt="Screenshot 2025-11-03 at 11 39 55 AM" src="https://github.com/user-attachments/assets/05477b61-3c03-44ba-bbd8-9e361e78189a" />
 
